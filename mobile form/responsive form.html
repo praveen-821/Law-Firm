@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Law Firm Form</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f9f9f9;
+      padding: 20px;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #16213e;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #16213e;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #0f3460;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+      form {
+        padding: 20px;
+      }
+      h2 {
+        font-size: 20px;
+      }
+      input, textarea, select {
+        font-size: 14px;
+      }
+      button {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <h2>Law Firm Application Form</h2>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" required>
+    
+    <label for="email">Email:</label>
+    <input type="email" id="email" required>
+    
+    <label for="phone">Phone:</label>
+    <input type="tel" id="phone" required>
+    
+    <label for="service">Service Required:</label>
+    <select id="service" required>
+      <option value="">-- Select --</option>
+      <option>Criminal Litigation</option>
+      <option>Civil Cases</option>
+      <option>Corporate Law</option>
+      <option>Family & Divorce</option>
+      <option>Property Disputes</option>
+    </select>
+    
+    <label for="message">Your Message:</label>
+    <textarea id="message" rows="4" required></textarea>
+    
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

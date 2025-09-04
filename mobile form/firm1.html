@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yadav Law Firm</title>
+  <style>
+    /* Global Styling */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+    body {
+      line-height: 1.6;
+      background: #f9f9f9;
+      position: relative;
+    }
+
+    /* Watermark */
+    body::before {
+      content: "Yadav Law Firm";
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      font-size: 60px;
+      color: rgba(0,0,0,0.05);
+      transform: translate(-50%, -50%) rotate(-30deg);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    header {
+      background: #1a1a2e;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    /* Moving animation text */
+    .welcome {
+      font-size: 2rem;
+      white-space: nowrap;
+      display: inline-block;
+      animation: move 10s linear infinite;
+    }
+
+    @keyframes move {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* Navbar */
+    nav {
+      background: #16213e;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hamburger */
+    .menu-toggle {
+      display: none;
+      cursor: pointer;
+      font-size: 24px;
+      color: #fff;
+      background: none;
+      border: none;
+    }
+
+    .menu-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    section {
+      padding: 40px 20px;
+      background: #fff;
+      margin: 20px auto;
+      max-width: 1000px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      position: relative;
+      z-index: 1;
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: #16213e;
+      text-align: center;
+    }
+
+    /* Proprietor */
+    .proprietor {
+      text-align: center;
+    }
+    .proprietor img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #16213e;
+      margin-bottom: 10px;
+    }
+
+    /* Reviews */
+    .reviews textarea {
+      width: 100%;
+      height: 80px;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    .reviews button {
+      padding: 10px 20px;
+      background: #16213e;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+    }
+    .reviews button:hover {
+      background: #0f3460;
+    }
+    .review-list {
+      margin-top: 15px;
+      padding: 10px;
+      background: #f4f4f4;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      background: #1a1a2e;
+      color: #fff;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .welcome {
+        font-size: 1.4rem;
+      }
+      nav {
+        text-align: left;
+      }
+      .menu-toggle {
+        display: block;
+        margin: 0 auto;
+      }
+      .menu-links {
+        display: none;
+        flex-direction: column;
+        text-align: center;
+      }
+      .menu-links a {
+        margin: 10px 0;
+      }
+      .menu-links.active {
+        display: flex;
+      }
+      body::before {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="welcome">Welcome to Yadav Law Firm</h1>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+    <div class="menu-links" id="menuLinks">
+      <a href="#about">About Us</a>
+      <a href="#services">Our Services</a>
+      <a href="#proprietor">Proprietor</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact Us</a>
+      <a href="responsive form.html">Please fill the form here</a>
+    </div>
+  </nav>
+
+  <!-- About Us -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Yadav Law Firm is committed to providing exceptional legal services 
+      with integrity, professionalism, and respect for our clients. 
+      Our mission is to deliver results-driven solutions in civil, criminal, 
+      and corporate legal matters.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Criminal & Civil Litigation</li>
+      <li>Corporate Law & Business Consultation</li>
+      <li>Family & Divorce Matters</li>
+      <li>Property & Real Estate Disputes</li>
+      <li>Legal Documentation & Contracts</li>
+    </ul>
+  </section>
+
+  <!-- Proprietor -->
+  <section id="proprietor" class="proprietor">
+    <h2>About the Proprietor</h2>
+    <img src="proprietor.jpg" alt="Proprietor">
+    <p><strong>Advocate Praveen Yadav</strong></p>
+    <p>
+      Advocate Praveen Yadav, founder of Yadav Law Firm, has extensive experience 
+      in litigation and corporate advisory. He has successfully handled 
+      numerous high-profile cases, ensuring justice for his clients.
+    </p>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="reviews">
+    <h2>Reviews & Comments</h2>
+    <textarea id="reviewText" placeholder="Write your review..."></textarea>
+    <button onclick="addReview()">Submit</button>
+    <div id="reviewList" class="review-list"></div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Email:</strong> praveenyadav2059@gmail.com</p>
+    <p><strong>Phone:</strong> +977-9813138086, +977-9864236338</p>
+    <p><strong>Address:</strong> Pokhara-26, Budibazar, Nepal</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Yadav Law Firm | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function addReview() {
+      let reviewText = document.getElementById("reviewText").value;
+      if (reviewText.trim() !== "") {
+        let reviewList = document.getElementById("reviewList");
+        let newReview = document.createElement("p");
+        newReview.textContent = reviewText;
+        reviewList.appendChild(newReview);
+        document.getElementById("reviewText").value = "";
+      } else {
+        alert("Please write a review before submitting!");
+      }
+    }
+
+    function toggleMenu() {
+      let menu = document.getElementById("menuLinks");
+      menu.classList.toggle("active");
+    }
+  </script>
+</body>
+</html>
